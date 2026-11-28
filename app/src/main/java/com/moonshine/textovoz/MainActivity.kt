@@ -162,7 +162,7 @@ class MainActivity : AppCompatActivity() {
                     Toast.LENGTH_LONG
                 ).show()
                 try {
-                    startActivity(Intent(TextToSpeech.ACTION_INSTALL_TTS_DATA))
+                    startActivity(Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA))
                 } catch (_: Exception) {}
             }
         }
