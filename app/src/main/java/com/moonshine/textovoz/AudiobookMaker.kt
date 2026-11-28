@@ -120,7 +120,7 @@ class AudiobookMaker(
     }
 
     private fun splitSentences(text: String): List<String> {
-        val re = Regex("[^.!?\n]+[.!?\n]*\s*")
+        val re = Regex("[^.!?\n]+[.!?\n]*\\s*")
         val list = re.findAll(text).map { it.value }.toMutableList()
         if (list.isEmpty() && text.isNotBlank()) list.add(text)
         return list
