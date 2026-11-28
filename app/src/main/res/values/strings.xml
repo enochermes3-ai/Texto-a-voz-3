@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Texto a Voz</string>
+    <string-array name="presets_voz">
+        <item>Personalizado</item>
+        <item>Narrador estable</item>
+        <item>Voz grave</item>
+        <item>Voz aguda</item>
+        <item>Lectura rápida</item>
+        <item>Lectura lenta</item>
+    </string-array>
+</resources>

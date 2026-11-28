@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#121417</color>
+    <color name="bg_panel">#1E2229</color>
+    <color name="bg_editor">#FFFFFF</color>
+    <color name="text_editor">#111111</color>
+    <color name="text_hint">#666666</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#B8C0CC</color>
+    <color name="accent_primary">#2563EB</color>
+    <color name="accent_secondary">#059669</color>
+    <color name="accent_danger">#DC2626</color>
+    <color name="highlight_sentence">#FFE047</color>
+</resources>
